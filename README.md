@@ -28,10 +28,3 @@ GitHub: https://github.com/renangomes1
 2. Coloque os arquivos na pasta `htdocs` do XAMPP.
 3. Inicie o Apache.
 4. Acesse `http://localhost/apresentacao-web-services`.
-
-## Tecnologias utilizadas
-
-- PHP
-- HTML5
-- CSS3
-- JavaScript
